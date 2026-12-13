@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+*.env
+
+# Streamlit cache
+.streamlit/
+.cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter/Colab
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Pip wheel cache
+pip-wheel-metadata/
